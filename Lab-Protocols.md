@@ -1,1 +1,1 @@
-Main Page for Laboratory Procotols
+Main Page for Laboratory Protocols
